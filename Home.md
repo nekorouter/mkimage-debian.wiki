@@ -12,6 +12,3 @@ Todo list:
 
 ***
 
-For Sifive Unmatched, check this page.
-
-For Mangopi MQ-Pro, check this page.
