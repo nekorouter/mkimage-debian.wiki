@@ -7,6 +7,10 @@ Boot Option: SPI Flash, MicroSD Card, USB Storage
 
 Datasheet & Errata: https://linux-sunxi.org/D1, https://github.com/DongshanPI/Awesome_RISCV-AllwinnerD1/tree/master/Tina-SDK
 
+## Install on MicroSD Card
+
+TODO
+
 ### Mangopi MQ-Pro
 
 TODO
