@@ -65,7 +65,3 @@ Boot from onboard flash (QSPI0): 0110
 
 >On [hifive-unmatched-schematics-v3.pdf](https://sifive.cdn.prismic.io/sifive/6a06d6c0-6e66-49b5-8e9e-e68ce76f4192_hifive-unmatched-schematics-v3.pdf), SD Card is connected to SPI0, but on [fu740-c000-manual-v1p6.pdf](https://sifive.cdn.prismic.io/sifive/1a82e600-1f93-4f41-b2d8-86ed8b16acba_fu740-c000-manual-v1p6.pdf), there is a table 19 where mentioned "QSPI2 SD Card", and it matched boot from sd card case. need more research?
 
-## Similar Projects
-https://wiki.debian.org/InstallingDebianOn/SiFive/HiFiveUnmatched
-
-https://github.com/XYenChi/bootloader
