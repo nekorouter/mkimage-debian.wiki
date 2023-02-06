@@ -12,3 +12,10 @@ Todo list:
 
 ***
 
+Similar Projects:
+
+https://wiki.debian.org/InstallingDebianOn/SiFive/HiFiveUnmatched
+
+https://github.com/XYenChi/bootloader
+
+https://github.com/deepin-community/deepin-riscv-board 
