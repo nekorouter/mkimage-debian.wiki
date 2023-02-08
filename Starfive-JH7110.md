@@ -7,6 +7,8 @@ Boot Option: SPI Flash, MicroSD Card, eMMC Storage
 
 Datasheet & Errata: No??? (Up to 2023/2/8)
 
+> CPU Spec: https://www.zukeran.org/shin/d/2023/01/13/visionfive2-6/
+
 ## Install on MicroSD Card
 
 
