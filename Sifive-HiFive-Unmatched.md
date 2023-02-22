@@ -39,6 +39,8 @@ This will make a sdcard only contains opensbi and u-boot, suitable for boot form
 
 ### Flash U-Boot Unmatched onboard Flash
 
+the ```other/mkimage-uboot.sh``` will help to build a image only contain SPL and u-boot, so you can flash it to onboard SPI flash.
+
 ```
 sudo mkimage-uboot.sh -o [image_file_name]
 (copy output image file to unmatched)
@@ -46,6 +48,8 @@ sudo modprobe mtdblock    # Load the MTD block driver
 sudo dd if=[image_file_name] of=/dev/mtdblock0 status=progress    # flash image to MTD device (SPI Flash)
 ```
 After this step, set the "BOOT MODE SEL" switches to "0110" and boot.
+
+> FreeBSD wiki has a more detailed instruction, see https://wiki.freebsd.org/riscv/HiFiveUnmatched
 
 ### Partitions
 Rootfs: ext4, must have ```legacy_boot``` flag set for extlinux boot
