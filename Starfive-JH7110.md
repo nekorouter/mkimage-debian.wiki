@@ -14,6 +14,9 @@ Datasheet & Errata: No??? (Up to 2023/2/8)
 
 ### Starfive VisionFive2
 
+Change ```MACHINE``` to ```starfive_jh7110```, and run ```mkimage.sh``` as sudo.
+
+Flash ```starfive_jh7110-[date]-[time].img``` to microSD card using ```dd```.
 
 ### PINE Star64
 Waiting for board release.
